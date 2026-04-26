@@ -1,0 +1,48 @@
+<sdf version='1.7'>
+  <world name='parking_world'>
+    <include><uri>model://sun</uri></include>
+    <include><uri>model://ground_plane</uri></include>
+
+    <model name='block_1'>
+      <pose>1.0 -2.0 0.5 0 0 0</pose>
+      <static>1</static>
+      <link name='link'>
+        <collision name='col'><geometry><box><size>2 1 1</size></box></geometry></collision>
+        <visual name='vis'>
+          <geometry><box><size>2 1 1</size></box></geometry>
+          <material><script><name>Gazebo/Bricks</name></script></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name='block_2'>
+      <pose>4.25 -2.0 0.5 0 0 0</pose>
+      <static>1</static>
+      <link name='link'>
+        <collision name='col'><geometry><box><size>1.5 1 1</size></box></geometry></collision>
+        <visual name='vis'>
+          <geometry><box><size>1.5 1 1</size></box></geometry>
+          <material><script><name>Gazebo/Bricks</name></script></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name='block_3'>
+      <pose>8.5 -2.0 0.5 0 0 0</pose>
+      <static>1</static>
+      <link name='link'>
+        <collision name='col'><geometry><box><size>2 1 1</size></box></geometry></collision>
+        <visual name='vis'>
+          <geometry><box><size>2 1 1</size></box></geometry>
+          <material><script><name>Gazebo/Bricks</name></script></material>
+        </visual>
+      </link>
+    </model>
+
+    <physics type='ode'>
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+      <real_time_update_rate>1000</real_time_update_rate>
+    </physics>
+  </world>
+</sdf>
